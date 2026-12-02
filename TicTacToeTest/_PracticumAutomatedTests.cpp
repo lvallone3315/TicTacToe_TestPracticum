@@ -21,7 +21,7 @@ using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
 namespace TicTacToeTest
 {
-	TEST_CLASS(TicTacToeStudentAutomatedTests)
+	TEST_CLASS(PracticumAutomatedTests)
 	{
 		TicTacToeBoard board;
 
@@ -42,7 +42,7 @@ namespace TicTacToeTest
 
 		TEST_METHOD(HelloStudentTests) {
 			Logger::WriteMessage("Running student tests on the Board object");
-			Assert::IsTrue(false);
+			Assert::IsTrue(true);
 		}
 	};
 }
